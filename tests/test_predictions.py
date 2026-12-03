@@ -49,11 +49,7 @@ def create_test_features():
     }])
 
     scaled = scaler.transform(features)
-
-    return pd.DataFrame(
-    scaled,
-    columns=features.columns
-)
+    return pd.DataFrame(scaled, columns=features.columns)
 
 
 @pytest.fixture
