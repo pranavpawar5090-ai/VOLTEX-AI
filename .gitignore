@@ -19,10 +19,6 @@ env/
 # Jupyter Notebooks
 .ipynb_checkpoints/
 
-# Data & Models (large files)
-*.csv
-*.pkl
-
 # OS files
 .DS_Store
 Thumbs.db
